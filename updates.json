@@ -1,0 +1,13 @@
+{
+  "addons": {
+    "chatgpt-sound-notifications-local@example.invalid": {
+      "updates": [
+        {
+          "version": "1.9.18",
+          "update_link": "https://vaheli.github.io/chatgpt-sound-updates/releases/1.9.18/chatgpt-sound-notifications.xpi",
+          "update_hash": "sha256:15d44a01aafc8a61c0dd7dca972124b1cc6d32d853418d3a3eebada9e596fcc6"
+        }
+      ]
+    }
+  }
+}
