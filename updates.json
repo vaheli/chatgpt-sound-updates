@@ -3,9 +3,9 @@
     "chatgpt-sound-notifications-local@example.invalid": {
       "updates": [
         {
-          "version": "1.9.18",
-          "update_link": "https://vaheli.github.io/chatgpt-sound-updates/releases/1.9.18/chatgpt-sound-notifications.xpi",
-          "update_hash": "sha256:15d44a01aafc8a61c0dd7dca972124b1cc6d32d853418d3a3eebada9e596fcc6"
+          "version": "1.9.19",
+          "update_link": "https://vaheli.github.io/chatgpt-sound-updates/releases/1.9.19/chatgpt-sound-notifications.xpi",
+          "update_hash": "sha256:744a3be6ced6fe10699ffb47b3c335cb251d9acbb9150f01e45a80892ede026c"
         }
       ]
     }
